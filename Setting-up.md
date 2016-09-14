@@ -16,4 +16,6 @@ After you have created a `Gemfile`, run `bundle` in your console to install the 
 
 To use the library in a `.rb` file, simply require the gem.
 
-`require 'tumblr_client'`
+```ruby
+require 'tumblr_client'
+```
