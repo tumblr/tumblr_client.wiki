@@ -21,3 +21,5 @@ submissions.each do |sub|
     answer: 'I am replying to this ask!')
 end
 ```
+
+Note: asks published in this method will *always* be public.  The endpoint for responding to an ask privately is currently undocumented.
