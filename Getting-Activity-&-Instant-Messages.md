@@ -1,0 +1,1 @@
+The Tumblr v2 API does not currently support public access to the endpoints used to show instant messages and dashboard activity.
