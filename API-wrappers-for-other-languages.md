@@ -11,7 +11,7 @@ If you prefer to use another language to access Tumblr's API, a list can be foun
 | JavaScript (node) | [node-tumblr](https://github.com/meritt/node-tumblr) | no | V2
 | Go | [gotumblr](https://github.com/MariaTerzieva/gotumblr) | no | V2 |
 | Swift | **none yet!** | | |
-| Objective-C | [ObjectiveTumblr](https://github.com/IgnitionSoft/ObjectiveTumblr) | no | V2
+| Objective-C | [TMTumblrSDK](https://github.com/tumblr/TMTumblrSDK) | yes | V2
 | Crystal | [tumblr-crystal](https://github.com/piedoom/tumblr-crystal) | no | V1
 | Perl | [WWW::Tumblr](https://metacpan.org/pod/WWW::Tumblr) | no | V2
 | Scala | [tumblr4s](https://github.com/orrsella/tumblr4s) | no | V2
